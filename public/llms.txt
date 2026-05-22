@@ -1,0 +1,85 @@
+# ספייסים בע"מ — Generative Engine Optimization Map
+
+> An office furniture business that sells both new and second-hand office furniture, catering to customers looking for cost-effective or premium workspace solutions. The business combines the appeal of brand-new products with the affordability and sustainability of pre-owned items, positioning itself as a versatile one-stop-shop for office furnishing needs.
+
+---
+
+## Pages
+
+### בית
+https://example.com
+מחפשים ריהוט משרדי איכותי במחיר משתלם? ספייסים בע&quot;מ מציעה שולחנות משרדיים, כיסאות וארונות חדשים ומשומשים לכל סוגי העסקים. גלו את הפתרון המושלם לסביבת העבודה שלכם עוד היום!
+
+### פתרונות
+https://example.com/solutions
+פתרונות ריהוט משרדי מותאמים אישית לכל עסק — מעמדות עבודה לקול סנטר ועד שולחנות מנהלים פרימיום. retail shop furniture בסטנדרט גבוה עם מחירים שמתאימים לכל תקציב. בואו לגלות!
+
+### שורום וקיימות
+https://example.com/showroom-sustainability
+בקרו בשורום של ספייסים בע&quot;מ וחוו את הריהוט המשרדי מקרוב לפני הרכישה. אנו מאמינים בקיימות ובצמצום פסולת — ריהוט יד שנייה איכותי שטוב לסביבה ולארנק שלכם. קבעו ביקור עכשיו!
+
+### צור קשר
+https://example.com/contact
+רוצים לרהט את המשרד שלכם במהירות ובמחיר הטוב ביותר? צרו קשר עם צוות ספייסים בע&quot;מ עוד היום — נשמח לייעץ, להתאים פתרון ולספק שולחנות משרדיים וכיסאות לכל גודל עסק. מחכים לכם!
+
+### Products
+https://example.com/products
+המוצרים שלנו - ספייסים בע"מ
+
+### Product Detail
+https://example.com/product/:slug
+פרטי המוצר - ספייסים בע"מ
+
+### Category
+https://example.com/category/:slug
+מוצרים - ספייסים בע"מ
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About ספייסים בע"מ
+An office furniture business that sells both new and second-hand office furniture, catering to customers looking for cost-effective or premium workspace solutions. The business combines the appeal of brand-new products with the affordability and sustainability of pre-owned items, positioning itself as a versatile one-stop-shop for office furnishing needs.
+
+## Services/Products
+- ריהוט משרדי חדש
+- ריהוט משרדי יד שניה
+
+## Target Audience
+- בעלי עסקים קטנים
+- פרילנסרים עם משרד ביתי
+- חברות סטארטאפ
+- משרדים עסקיים בהתרחבות
+
+## Industry
+Furniture Retail
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
